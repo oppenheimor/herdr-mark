@@ -2,7 +2,7 @@
 
 把 Agent 回复里的结论和备注存进 Herdr，回到同一个 workspace 时从 **Mark** 侧栏找回。
 
-![Herdr 左侧的 Agent 回复和保存浮层，右侧按任务归档的 Mark 收藏及备注](assets/readme/preview.png)
+![在 Herdr 里选中预览环境登录失败的根因和处理规则，并在 Mark 侧栏查看摘录与发布备注](assets/readme/preview.png)
 
 ## 使用
 
